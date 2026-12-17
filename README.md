@@ -20,7 +20,7 @@ Prices are **Claude's estimate of a typical US used price** (a Kelley Blue Book 
 
 1. Create an empty GitHub repository and upload this folder (or push it).
 2. Open the **Actions** tab. The workflow `Android build` runs the unit tests and builds the APK. Run it manually with **Run workflow** if it has not started.
-3. When it finishes, open the run and download the artifact `carlens-debug`. Unzip it and copy `app-debug.apk` to your phone.
+3. When it finishes, open the repository's **Releases** page, find the `latest` release and download `CarLens-debug.apk` straight onto your phone. Every successful build on `main` replaces it. (The same APK is also a `carlens-debug` artifact on the run itself.)
 4. On the phone, allow installing from your browser or file manager when asked, then install.
 
 Each CI run signs the debug APK with a fresh debug key, so installing a newer build over an older one fails with a signature mismatch. Uninstall the old one first (your garage is deleted with it).
